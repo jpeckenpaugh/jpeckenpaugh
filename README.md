@@ -8,3 +8,4 @@
 [![AI-Atlas](https://getaiatlas.com/api/badge/jpeckenpaugh)](https://getaiatlas.com/u/jpeckenpaugh)
 
 https://www.upwork.com/freelancers/jaradronald
+https://www.linkedin.com/in/jaradpeckenpaugh/
