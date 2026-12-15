@@ -4,13 +4,10 @@
 
 I build distributed systems, data platforms and AI infrastructure. I want to be able to trace a decision, reproduce a result and explain what changed when a system behaves differently.
 
-Many of my projects run in your browser. Try a demo below or follow the source links to see how it works.
-
 <div>
   <a href="https://lodolite.studio/"><img align="right" src="assets/faux-index.svg" width="240" alt="Hi, I'm INDEX! I'm a little interactive agent that lives in your browser. Jarad built me to keep track of his projects. Well, that and show guests around, play a game or two, collect a little feedback… You know, important agent stuff. Want to have a look around? Open Lodolite Studio."></a>
-  <br>
-  <a href="https://www.linkedin.com/in/jaradpeckenpaugh/"><img src="assets/linkedin.svg" alt="LinkedIn"></a><br>
-  <a href="https://www.upwork.com/freelancers/jaradronald"><img src="assets/upwork.svg" alt="Upwork"></a>
+  <a href="https://www.linkedin.com/in/jaradpeckenpaugh/"><img src="assets/linkedin.svg" width="256" alt="LinkedIn"></a><br>
+  <a href="https://www.upwork.com/freelancers/jaradronald"><img src="assets/upwork.svg" width="240" alt="Upwork"></a>
   <br clear="both">
 </div>
 
