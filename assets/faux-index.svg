@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
     width="240" height="120" viewBox="0 0 240 120" role="img" aria-labelledby="title">
-  <title id="title">Hi I'm INDEX! Explore Lodolite Studio.</title>
+  <title id="title">Hi, I'm INDEX! Want to have a look around?</title>
   <style>
     .still { display:none }
     @media (prefers-reduced-motion: reduce) {
@@ -17,22 +17,6 @@
     <g id="eyes" fill="url(#ink)" opacity=".9">
       <circle cx="-6" cy="0" r="2.6"/><circle cx="6" cy="0" r="2.6"/>
     </g>
-    <g id="bubble">
-      <path d="M19 10H126Q141 10 141 25V43L154 56L138 53Q134 61 126 61H19Q4 61 4 46V25Q4 10 19 10Z"
-            fill="#fff" stroke="#9badc3" stroke-width="1.25"/>
-    </g>
-    <g id="hello">
-      <use xlink:href="#bubble"/>
-      <text x="72" y="41">Hi I'm INDEX!</text>
-    </g>
-    <g id="explore">
-      <use xlink:href="#bubble"/>
-      <text x="72" y="32" font-size="14">Let's explore a<tspan x="72" dy="17">project together.</tspan></text>
-    </g>
-    <g id="question">
-      <use xlink:href="#bubble"/>
-      <text x="72" y="32">So what will<tspan x="72" dy="18">it be?</tspan></text>
-    </g>
   </defs>
   <g transform="translate(192 66)">
     <g class="motion">
@@ -40,16 +24,16 @@
         values="0;1.08;.98;1" keyTimes="0;.65;.88;1"/>
       <svg x="-40" y="-40" width="80" height="80" viewBox="0 0 96 96" overflow="hidden">
         <g>
-          <animateTransform attributeName="transform" type="translate" begin="3.5s;7.3s"
-            dur=".8s" calcMode="discrete" values="0 0;0 0;0 0;-96 0;-96 0;-96 0;-192 0;-288 0;-384 0;-384 0;-480 0;-576 0;0 -96;-96 -96;-192 -96;-288 -96;-384 -96;-576 -96;-672 -96;-96 -192;-192 -192;-384 -192;-480 -192;-672 -192;0 -288;-96 -288;-288 -288;-384 -288;-576 -288;-672 -288;-96 -384;-192 -384;-384 -384;-480 -384;-576 -384;-672 -384;0 -480;-192 -480;-288 -480;-384 -480;-384 -480;-480 -480;-576 -480;-672 -480;-672 -480;-672 -480;0 0;0 0"/>
+          <animateTransform attributeName="transform" type="translate" begin="24.3s"
+            dur="0.8s" calcMode="discrete" values="0 0;0 0;0 0;-96 0;-96 0;-96 0;-192 0;-288 0;-384 0;-384 0;-480 0;-576 0;0 -96;-96 -96;-192 -96;-288 -96;-384 -96;-576 -96;-672 -96;-96 -192;-192 -192;-384 -192;-480 -192;-672 -192;0 -288;-96 -288;-288 -288;-384 -288;-576 -288;-672 -288;-96 -384;-192 -384;-384 -384;-480 -384;-576 -384;-672 -384;0 -480;-192 -480;-288 -480;-384 -480;-384 -480;-480 -480;-576 -480;-672 -480;-672 -480;-672 -480;0 0;0 0"/>
           <use xlink:href="#sheet"/>
         </g>
       </svg>
       <g transform="scale(1.53846)">
         <g>
-          <animateTransform attributeName="transform" type="scale" begin=".61s" dur=".14s"
+          <animateTransform attributeName="transform" type="scale" begin="19.9s;20.26s" dur=".18s"
             values="1 1;1 .08;1 1"/>
-          <animateTransform attributeName="transform" type="scale" begin="10.6s" dur="22s"
+          <animateTransform attributeName="transform" type="scale" begin="25.1s" dur="22s"
             repeatCount="indefinite" keyTimes="0;.233;.236;.239;.538;.541;.544;.738;.741;.744;.994;.997;1"
             values="1 1;1 1;1 .08;1 1;1 1;1 .08;1 1;1 1;1 .08;1 1;1 1;1 .08;1 1"/>
           <use xlink:href="#eyes"/>
@@ -63,18 +47,8 @@
       <use xlink:href="#eyes" transform="scale(1.53846)"/>
     </g>
   </g>
-  <g text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#14233c">
-    <g class="motion">
-      <use xlink:href="#hello" opacity="0">
-        <animate attributeName="opacity" begin="1s" dur="2.5s" values="0;1;1;0" keyTimes="0;.06;.94;1"/>
-      </use>
-      <use xlink:href="#explore" opacity="0">
-        <animate attributeName="opacity" begin="4.3s" dur="3s" values="0;1;1;0" keyTimes="0;.05;.95;1"/>
-      </use>
-      <use xlink:href="#question" opacity="0">
-        <animate attributeName="opacity" begin="8.1s" dur="2.5s" values="0;1;1;0" keyTimes="0;.06;.94;1"/>
-      </use>
-    </g>
-    <use class="still" xlink:href="#hello"/>
+  <g text-anchor="middle" font-family="Arial, sans-serif" fill="#14233c">
+    <g class="motion"><g opacity="0"><animate attributeName="opacity" begin="0.6s" dur="2.4s" values="0;1;1;0" keyTimes="0;.04;.96;1"/><g font-size="16" font-weight="bold"><rect x="2" y="43" width="142" height="34" rx="13" fill="white" stroke="#9badc3" stroke-width="1.25"/><path d="M143 54L154 64L143 66" fill="white" stroke="#9badc3" stroke-width="1.25"/><text x="73" y="65">Hi, I'm INDEX!</text></g></g><g opacity="0"><animate attributeName="opacity" begin="3s" dur="4s" values="0;1;1;0" keyTimes="0;.04;.96;1"/><g font-size="14"><rect x="2" y="19" width="142" height="82" rx="13" fill="white" stroke="#9badc3" stroke-width="1.25"/><path d="M143 54L154 64L143 66" fill="white" stroke="#9badc3" stroke-width="1.25"/><text x="73" y="41">I'm a little</text><text x="73" y="57">interactive agent</text><text x="73" y="73">that lives in</text><text x="73" y="89">your browser.</text></g></g><g opacity="0"><animate attributeName="opacity" begin="7s" dur="3.6s" values="0;1;1;0" keyTimes="0;.04;.96;1"/><g font-size="14"><rect x="2" y="27" width="142" height="66" rx="13" fill="white" stroke="#9badc3" stroke-width="1.25"/><path d="M143 54L154 64L143 66" fill="white" stroke="#9badc3" stroke-width="1.25"/><text x="73" y="49">Jarad built me to</text><text x="73" y="65">keep track of</text><text x="73" y="81">his projects.</text></g></g><g opacity="0"><animate attributeName="opacity" begin="10.6s" dur="6s" values="0;1;1;0" keyTimes="0;.04;.96;1"/><g font-size="14"><rect x="2" y="3" width="142" height="114" rx="13" fill="white" stroke="#9badc3" stroke-width="1.25"/><path d="M143 54L154 64L143 66" fill="white" stroke="#9badc3" stroke-width="1.25"/><text x="73" y="25">Well, that and</text><text x="73" y="41">show guests</text><text x="73" y="57">around, play a</text><text x="73" y="73">game or two,</text><text x="73" y="89">collect a little</text><text x="73" y="105">feedback…</text></g></g><g opacity="0"><animate attributeName="opacity" begin="16.6s" dur="3.2s" values="0;1;1;0" keyTimes="0;.04;.96;1"/><g font-size="14"><rect x="2" y="27" width="142" height="66" rx="13" fill="white" stroke="#9badc3" stroke-width="1.25"/><path d="M143 54L154 64L143 66" fill="white" stroke="#9badc3" stroke-width="1.25"/><text x="73" y="49">You know,</text><text x="73" y="65">important agent</text><text x="73" y="81">stuff.</text></g></g><g opacity="0"><animate attributeName="opacity" begin="20.7s" dur="3.6s" values="0;1;1;0" keyTimes="0;.04;.96;1"/><g font-size="16" font-weight="bold"><rect x="2" y="35" width="142" height="50" rx="13" fill="white" stroke="#9badc3" stroke-width="1.25"/><path d="M143 54L154 64L143 66" fill="white" stroke="#9badc3" stroke-width="1.25"/><text x="73" y="57">Want to have</text><text x="73" y="73">a look around?</text></g></g></g>
+    <g class="still"><g font-size="16" font-weight="bold"><rect x="2" y="43" width="142" height="34" rx="13" fill="white" stroke="#9badc3" stroke-width="1.25"/><path d="M143 54L154 64L143 66" fill="white" stroke="#9badc3" stroke-width="1.25"/><text x="73" y="65">Hi, I'm INDEX!</text></g></g>
   </g>
 </svg>
