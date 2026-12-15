@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="138" height="34" role="img" aria-label="lodolite.net">
-  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#6265ff"/><stop offset="1" stop-color="#00cbb2"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="34" role="img" aria-label="lodolite.net">
   <rect width="100%" height="100%" rx="9" fill="#10162c"/>
-  <circle cx="16" cy="17" r="6" fill="url(#g)"/>
-  <text x="29" y="22" fill="#f1f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">lodolite.net</text>
-  <path d="M117 21l8-8m-7 0h7v7" stroke="#50ded6" stroke-width="1.6" fill="none"/>
+  <g transform="translate(6 5)" fill="none" stroke="#98dfab" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM8 2v3m4-3v3m4-3v3M8 19v3m4-3v3m4-3v3M2 8h3m-3 4h3m-3 4h3M19 8h3m-3 4h3m-3 4h3"/>
+  </g>
+  <text x="35" y="22" fill="#f1f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">lodolite.net</text>
+  <path d="M123 21l8-8m-7 0h7v7" stroke="#50ded6" stroke-width="1.6" fill="none"/>
 </svg>

@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="132" height="34" role="img" aria-label="getops.net">
-  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#6265ff"/><stop offset="1" stop-color="#00cbb2"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="34" role="img" aria-label="getops.net">
   <rect width="100%" height="100%" rx="9" fill="#10162c"/>
-  <circle cx="16" cy="17" r="6" fill="url(#g)"/>
-  <text x="29" y="22" fill="#f1f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">getops.net</text>
-  <path d="M111 21l8-8m-7 0h7v7" stroke="#50ded6" stroke-width="1.6" fill="none"/>
+  <g transform="translate(6 5)" fill="none" stroke="#85caff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="22.45,10.97 22.45,13.03 19.46,14.26 18.88,15.68 20.12,18.66 18.66,20.12 15.68,18.88 14.26,19.46 13.03,22.45 10.97,22.45 9.74,19.46 8.32,18.88 5.34,20.12 3.88,18.66 5.12,15.68 4.54,14.26 1.55,13.03 1.55,10.97 4.54,9.74 5.12,8.32 3.88,5.34 5.34,3.88 8.32,5.12 9.74,4.54 10.97,1.55 13.03,1.55 14.26,4.54 15.68,5.12 18.66,3.88 20.12,5.34 18.88,8.32 19.46,9.74"/><circle cx="12" cy="12" r="3.4"/>
+  </g>
+  <text x="35" y="22" fill="#f1f5ff" font-family="Arial,sans-serif" font-size="14" font-weight="bold">getops.net</text>
+  <path d="M117 21l8-8m-7 0h7v7" stroke="#50ded6" stroke-width="1.6" fill="none"/>
 </svg>
