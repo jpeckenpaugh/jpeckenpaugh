@@ -8,13 +8,13 @@ Many of my projects run in your browser. Try a demo below or follow the source l
 
 <table>
   <tr>
-    <td width="600" valign="middle">
+    <td width="490" valign="middle">
       <div align="left">
         <a href="https://www.linkedin.com/in/jaradpeckenpaugh/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
         <a href="https://www.upwork.com/freelancers/jaradronald"><img src="assets/upwork.svg" alt="Upwork"></a>
       </div>
     </td>
-    <td width="240" valign="middle">
+    <td width="350" valign="middle">
       <div align="right">
         <a href="https://lodolite.studio/"><img src="assets/faux-index.svg" width="240" alt="Hi I'm INDEX! Let's explore a project together. So what will it be? Open Lodolite Studio."></a>
       </div>
