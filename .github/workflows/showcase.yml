@@ -1,0 +1,21 @@
+name: Refresh project showcase
+on:
+  schedule:
+    - cron: '27 9 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/showcase.py
+      - name: Publish changed cards
+        run: |
+          git add README.md assets/*.webp
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Livive project showcase'
+          git push
