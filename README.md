@@ -18,12 +18,12 @@ Many of my projects run in your browser. Try a demo below or follow the source l
 
 | Site | What you’ll find |
 | --- | --- |
-| [![Livive](assets/livive.svg)](https://www.livive.net/?ref=github.com) | Play games and try AI experiments and language tools in your browser. |
-| [![getops.net](assets/getops.net.svg)](https://getops.net/) | Manage ML models and AI tools with self-hosted workflows and audit trails. |
-| [![getops.org](assets/getops.org.svg)](https://getops.org/) | Explore AI operations through hands-on labs, datasets and runnable experiments. |
-| [![lodolite.net](assets/lodolite.net.svg)](https://lodolite.net/) | Browse Rust crates for ARM emulation, graphics and hardware simulation. |
-| [![lodolite.studio](assets/lodolite.studio.svg)](https://lodolite.studio/) | Explore four interactive figures and open the Lodolite project catalog. |
-| [![seek-depth.net](assets/seek-depth.net.svg)](https://seek-depth.net/) | Rotate a 3D puzzle cube and chain cascading matches against a friend or the AI. |
+| [![Livive](assets/livive.svg?v=06770fe)](https://www.livive.net/?ref=github.com) | Play games and try AI experiments and language tools in your browser. |
+| [![getops.net](assets/getops.net.svg?v=06770fe)](https://getops.net/) | Manage ML models and AI tools with self-hosted workflows and audit trails. |
+| [![getops.org](assets/getops.org.svg?v=06770fe)](https://getops.org/) | Explore AI operations through hands-on labs, datasets and runnable experiments. |
+| [![lodolite.net](assets/lodolite.net.svg?v=06770fe)](https://lodolite.net/) | Browse Rust crates for ARM emulation, graphics and hardware simulation. |
+| [![lodolite.studio](assets/lodolite.studio.svg?v=06770fe)](https://lodolite.studio/) | Explore four interactive figures and open the Lodolite project catalog. |
+| [![seek-depth.net](assets/seek-depth.net.svg?v=06770fe)](https://seek-depth.net/) | Rotate a 3D puzzle cube and chain cascading matches against a friend or the AI. |
 
 ## Selected projects
 
