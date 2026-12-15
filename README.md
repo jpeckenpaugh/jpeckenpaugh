@@ -1,16 +1,26 @@
-[![Livive interactive portfolio](assets/livive-banner.png)](https://www.livive.net/?ref=github.com)
-
 # Jarad Peckenpaugh
 
 **Cloud Architect · Data Engineer · AI Systems Engineer**
-
-<a href="https://lodolite.studio/"><img align="right" src="./assets/faux-index.svg" width="240" height="120" alt="Hi, I'm INDEX! Explore Lodolite Studio."></a>
 
 I build distributed systems, data platforms and AI infrastructure. I want to be able to trace a decision, reproduce a result and explain what changed when a system behaves differently.
 
 Many of my projects run in your browser. Try a demo below or follow the source links to see how it works.
 
-[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/jaradpeckenpaugh/) [![Upwork](assets/upwork.svg)](https://www.upwork.com/freelancers/jaradronald)
+<table>
+  <tr>
+    <td width="600" valign="middle">
+      <div align="left">
+        <a href="https://www.linkedin.com/in/jaradpeckenpaugh/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
+        <a href="https://www.upwork.com/freelancers/jaradronald"><img src="assets/upwork.svg" alt="Upwork"></a>
+      </div>
+    </td>
+    <td width="240" valign="middle">
+      <div align="right">
+        <a href="https://lodolite.studio/"><img src="assets/faux-index.svg" width="240" alt="Hi I'm INDEX! Let's explore a project together. So what will it be? Open Lodolite Studio."></a>
+      </div>
+    </td>
+  </tr>
+</table>
 
 ## My sites
 
