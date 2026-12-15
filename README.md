@@ -10,6 +10,8 @@ Many of my projects run in your browser. Try a demo below or follow the source l
 
 [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/jaradpeckenpaugh/) [![Upwork](assets/upwork.svg)](https://www.upwork.com/freelancers/jaradronald) [![Livive](assets/livive.svg)](https://www.livive.net/?ref=github.com)
 
+[![getops.net](assets/getops.net.svg)](https://getops.net/) [![getops.org](assets/getops.org.svg)](https://getops.org/) [![lodolite.net](assets/lodolite.net.svg)](https://lodolite.net/) [![lodolite.studio](assets/lodolite.studio.svg)](https://lodolite.studio/) [![seek-depth.net](assets/seek-depth.net.svg)](https://seek-depth.net/)
+
 ## Selected projects
 
 <!-- showcase -->
