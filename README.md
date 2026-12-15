@@ -8,9 +8,18 @@ I build distributed systems, data platforms and AI infrastructure. I want to be 
 
 Many of my projects run in your browser. Try a demo below or follow the source links to see how it works.
 
-[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/jaradpeckenpaugh/) [![Upwork](assets/upwork.svg)](https://www.upwork.com/freelancers/jaradronald) [![Livive](assets/livive.svg)](https://www.livive.net/?ref=github.com)
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/jaradpeckenpaugh/) [![Upwork](assets/upwork.svg)](https://www.upwork.com/freelancers/jaradronald)
 
-[![getops.net](assets/getops.net.svg)](https://getops.net/) [![getops.org](assets/getops.org.svg)](https://getops.org/) [![lodolite.net](assets/lodolite.net.svg)](https://lodolite.net/) [![lodolite.studio](assets/lodolite.studio.svg)](https://lodolite.studio/) [![seek-depth.net](assets/seek-depth.net.svg)](https://seek-depth.net/)
+## My sites
+
+| Site | What you’ll find |
+| --- | --- |
+| [![Livive](assets/livive.svg)](https://www.livive.net/?ref=github.com) | Play games and try AI experiments and language tools in your browser. |
+| [![getops.net](assets/getops.net.svg)](https://getops.net/) | Manage ML models and AI tools with self-hosted workflows and audit trails. |
+| [![getops.org](assets/getops.org.svg)](https://getops.org/) | Explore AI operations through hands-on labs, datasets and runnable experiments. |
+| [![lodolite.net](assets/lodolite.net.svg)](https://lodolite.net/) | Browse Rust crates for ARM emulation, graphics and hardware simulation. |
+| [![lodolite.studio](assets/lodolite.studio.svg)](https://lodolite.studio/) | Explore four interactive figures and open the Lodolite project catalog. |
+| [![seek-depth.net](assets/seek-depth.net.svg)](https://seek-depth.net/) | Rotate a 3D puzzle cube and chain cascading matches against a friend or the AI. |
 
 ## Selected projects
 
