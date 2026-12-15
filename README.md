@@ -4,6 +4,8 @@
 
 **Cloud Architect · Data Engineer · AI Systems Engineer**
 
+<a href="https://lodolite.studio/"><img align="right" src="./assets/faux-index.svg" width="240" height="120" alt="Hi, I'm INDEX! Explore Lodolite Studio."></a>
+
 I build distributed systems, data platforms and AI infrastructure. I want to be able to trace a decision, reproduce a result and explain what changed when a system behaves differently.
 
 Many of my projects run in your browser. Try a demo below or follow the source links to see how it works.
