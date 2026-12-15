@@ -6,21 +6,13 @@ I build distributed systems, data platforms and AI infrastructure. I want to be 
 
 Many of my projects run in your browser. Try a demo below or follow the source links to see how it works.
 
-<table>
-  <tr>
-    <td width="490" valign="middle">
-      <div align="left">
-        <a href="https://www.linkedin.com/in/jaradpeckenpaugh/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
-        <a href="https://www.upwork.com/freelancers/jaradronald"><img src="assets/upwork.svg" alt="Upwork"></a>
-      </div>
-    </td>
-    <td width="350" valign="middle">
-      <div align="right">
-        <a href="https://lodolite.studio/"><img src="assets/faux-index.svg" width="240" alt="Hi I'm INDEX! Let's explore a project together. So what will it be? Open Lodolite Studio."></a>
-      </div>
-    </td>
-  </tr>
-</table>
+<div>
+  <a href="https://lodolite.studio/"><img align="right" src="assets/faux-index.svg" width="240" alt="Hi I'm INDEX! Let's explore a project together. So what will it be? Open Lodolite Studio."></a>
+  <br>
+  <a href="https://www.linkedin.com/in/jaradpeckenpaugh/"><img src="assets/linkedin.svg" alt="LinkedIn"></a><br>
+  <a href="https://www.upwork.com/freelancers/jaradronald"><img src="assets/upwork.svg" alt="Upwork"></a>
+  <br clear="both">
+</div>
 
 ## My sites
 
